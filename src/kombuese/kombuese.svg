@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Original icon for the kombuese TOS package: a cooking pot
+       with steam. Drawn from scratch; not the upstream logo.
+       Transparent background, flat colors, no scripts. -->
+  <g fill="none" stroke="#c8432a" stroke-width="20" stroke-linecap="round">
+    <path d="M200 150 c-20 -18 20 -34 0 -56"/>
+    <path d="M256 142 c-20 -20 20 -38 0 -64"/>
+    <path d="M312 150 c-20 -18 20 -34 0 -56"/>
+  </g>
+  <g fill="#c8432a">
+    <rect x="96" y="196" width="320" height="30" rx="15"/>
+    <rect x="62" y="238" width="64" height="28" rx="14"/>
+    <rect x="386" y="238" width="64" height="28" rx="14"/>
+    <path d="M118 226 H394 V348 a56 56 0 0 1 -56 56 H174 a56 56 0 0 1 -56 -56 Z"/>
+  </g>
+  <g fill="#ff8a5c">
+    <circle cx="188" cy="300" r="16"/>
+    <circle cx="256" cy="316" r="16"/>
+    <circle cx="324" cy="300" r="16"/>
+  </g>
+</svg>
